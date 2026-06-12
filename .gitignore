@@ -1,0 +1,15 @@
+# Nextflow runtime
+nextflow/work/
+nextflow/.nextflow/
+nextflow/.nextflow.log*
+
+# Build artifacts
+rnaseq-workflow.zip
+
+# AWS-specific runtime params
+run-params.json
+
+# OS/editor
+.DS_Store
+*.swp
+.omc/

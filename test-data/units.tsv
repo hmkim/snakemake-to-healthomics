@@ -1,0 +1,5 @@
+sample_name	unit_name	fq1	fq2	strandedness
+A1	1	test-data/reads/a.scerevisiae.1.fq.gz	test-data/reads/a.scerevisiae.2.fq.gz	yes
+B1	1	test-data/reads/c.scerevisiae.1.fq.gz	test-data/reads/c.scerevisiae.2.fq.gz	none
+A2	1	test-data/reads/c.scerevisiae.1.fq.gz	test-data/reads/c.scerevisiae.2.fq.gz	none
+B2	1	test-data/reads/b.scerevisiae.1.fq.gz	test-data/reads/b.scerevisiae.2.fq.gz	reverse
